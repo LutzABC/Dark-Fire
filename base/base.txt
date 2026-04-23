@@ -1,0 +1,2 @@
+BPRE.gba == (Fire Red Version English)
+Place here a BPRE.gba file.
